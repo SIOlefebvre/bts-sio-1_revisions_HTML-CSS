@@ -1,0 +1,42 @@
+h1 {
+  color: darkblue;
+  text-align: center;
+  font-size: 32px;
+}
+
+table, th, td {
+  border: 1px solid black;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+.titre-section {
+  color: darkblue;
+}
+
+#selection {
+  border-bottom: 2px solid darkblue;
+}
+
+/* TP 2 : personnalisation de SoundWave */
+body { background-color: #141827; color: #f1f5f9; font-family: Arial, sans-serif; margin: 0; }
+header { background-color: #252e47; padding: 24px; text-align: center; }
+h1 { color: #a7f3d0; }
+.titre-section { color: #a7f3d0; }
+nav a { color: #dbeafe; margin: 0 8px; }
+main { max-width: 1000px; margin: 24px auto; padding: 0 18px; }
+section { margin-bottom: 30px; }
+.playlist { 
+background-color: #303b56; padding: 16px; margin: 12px 0; border-radius: 10px; 
+flex: 1 1 180px;
+}
+.liste-playlists { display: flex; gap: 16px; flex-wrap: wrap; }
+.playlist:hover { box-shadow: 0 4px 14px #0006; }
+table { width: 100%; }
+th, td { padding: 10px; }
+th { background-color: #303b56; }
+table, th, td { border-color: #8391a9; }
+#selection { border-bottom-color: #a7f3d0; }
+footer { text-align: center; padding: 16px; color: #b8c4d9; }
