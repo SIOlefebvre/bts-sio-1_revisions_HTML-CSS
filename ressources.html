@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TP et ressources — BTS SIO 1</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="hero"><div class="wrap"><p class="eyebrow">BTS SIO · 1re année</p><h1>TP et ressources</h1><p>Retrouvez les travaux pratiques réalisés pendant les séances de HTML et CSS.</p><nav aria-label="Navigation principale"><a href="index.html">Guide de révision</a><a href="activites.html">Activités et corrigés</a><a href="#tp">Travaux pratiques</a><a href="#ressources">Cours et ressources complémentaires</a></nav></div></header>
+<main class="wrap"><section class="intro"><h2>Comment utiliser cette page ?</h2><p>Les six TP sont présentés sous une forme condensée, adaptée aux révisions à la maison. Les consignes de dépôt des travaux en classe ne sont pas reprises. Pour télécharger un fichier, cliquez sur son lien ; placez les fichiers HTML et CSS associés dans le même dossier. Ouvrez ensuite index.html dans Firefox et modifiez le code avec VSCodium. Après chaque modification : Ctrl+S puis F5.</p><p>Le <a href="index.html">guide de révision</a> reste votre support principal. Il n'est pas nécessaire de refaire tous les TP : choisissez ceux qui correspondent à vos difficultés.</p></section>
+<section id="tp"><h2>Travaux pratiques</h2><nav class="subnav"><a href="#tp01">TP01</a><a href="#tp02">TP02</a><a href="#tp03">TP03</a><a href="#tp04">TP04</a><a href="#soundwave1">SoundWave 1</a><a href="#soundwave2">SoundWave 2</a></nav><article id="tp01"><h3>TP 01 — Découvrir HTML</h3><p>Observer, comprendre, pratiquer.</p><ol><li>Créez un dossier TP01-HTML. Dans exemple1.html, saisissez uniquement le texte ci-dessous et ouvrez-le dans Firefox.</li></ol><pre><code>Altruisme
+
+L'altruisme désigne un comportement visant à agir dans l'intérêt d'autrui,
+sans rechercher un avantage immédiat pour soi.</code></pre><p>Question 1 : que fait le navigateur des retours à la ligne du fichier ? Ajoutez ensuite des balises &lt;br&gt; pour observer la différence.</p><p>Créez exemple2.html avec la structure suivante :</p><pre><code>&lt;!doctype html&gt;
+&lt;html lang="fr"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Altruisme&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    Altruisme
+    L'altruisme désigne un comportement visant à agir dans l'intérêt d'autrui,
+    sans rechercher un avantage immédiat pour soi.
+&lt;/body&gt;
+&lt;/html&gt;</code></pre><p>Question 2 : comparez les deux fichiers. Qu’est-ce qui change dans la page et dans l’onglet ? Dans exemple3.html, remplacez le contenu du body par :</p><pre><code>&lt;h1&gt;Altruisme&lt;/h1&gt;
+&lt;p&gt;L'altruisme désigne un comportement visant à agir dans l'intérêt d'autrui,
+sans rechercher un avantage immédiat pour soi.&lt;/p&gt;</code></pre><p>Question 3 : qu'apportent h1 et p ?</p><p>Créez maintenant index.html : un title avec votre prénom suivi de « - BTS SIO », un h1 avec votre prénom et nom, et trois rubriques À propos de moi, Pourquoi le BTS SIO ? et Mes centres d’intérêt. Utilisez h2 et p. Question 4 : quelle différence entre title et h1 ?</p><p>Ajoutez une liste à puces de trois centres d’intérêt, puis testez une liste numérotée. Ajoutez une rubrique avec trois liens vers des sites Web. Créez un sous-dossier images, placez-y une image et affichez-la avec img. Question 5 : que signifient href, src et alt ?</p><details><summary>Correction et explications</summary><ol><li>Les espaces et retours à la ligne sont généralement regroupés. br force un retour à la ligne.</li><li>La structure html/head/body ne change pas nécessairement le rendu du texte. title apparaît dans l’onglet.</li><li>h1 donne au contenu le rôle de titre principal ; p celui de paragraphe. Le navigateur leur applique aussi des styles par défaut.</li><li>title est dans head et désigne le document ; h1 est dans body et désigne le titre du contenu.</li><li>href indique la destination d’un lien ; src l’emplacement de l’image ; alt son alternative textuelle.</li></ol><pre><code>&lt;ul&gt;
+  &lt;li&gt;Informatique&lt;/li&gt;
+  &lt;li&gt;Cinéma&lt;/li&gt;
+  &lt;li&gt;Sport&lt;/li&gt;
+&lt;/ul&gt;
+&lt;a href="https://developer.mozilla.org/"&gt;MDN&lt;/a&gt;
+&lt;img src="images/photo.jpg" alt="Description de l'image"&gt;</code></pre></details></article>
+<article id="tp02"><h3>TP 02 — Construire son CV Web en HTML</h3><p>Reprendre les balises courantes, les listes et les liens.</p><p>Fichier de départ : <a href="tp/cv/depart/index_cv_depart.html" download>index_cv_depart.html</a></p><ol><li>Créez votre dossier CV_prenom et renommez le fichier de départ index.html. Au lycée, le dossier se trouvait dans votre public_html.</li><li>Ouvrez index.html dans Firefox. Au lycée, vous pouviez également utiliser http://localhost/~votre_utilisateur/CV_prenom/.</li><li>Complétez title, h1, Profil, Formation, Compétences et Expériences.</li><li>Ajoutez Centres d’intérêt avec un h2 et une liste à puces d’au moins trois éléments.</li><li>Ajoutez une rubrique Liens et un lien vers le lycée. Testez ensuite target="_blank".</li></ol><pre><code>&lt;a href="https://www.louise-michel-grenoble.fr/"&gt;Lycée Louise Michel&lt;/a&gt;</code></pre><p>Lors du TP au lycée, vous avez aussi testé l’accès au CV depuis un autre poste avec l’adresse IP obtenue par hostname -I. Pour réviser chez vous, ouvrez simplement votre fichier dans Firefox.</p><details><summary>Correction et explications</summary><pre><code>&lt;h2&gt;Centres d'intérêt&lt;/h2&gt;
+&lt;ul&gt;
+    &lt;li&gt;Musique&lt;/li&gt;
+    &lt;li&gt;Sport&lt;/li&gt;
+    &lt;li&gt;Informatique&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Liens&lt;/h2&gt;
+&lt;a href="https://www.louise-michel-grenoble.fr/" target="_blank"&gt;Lycée Louise Michel&lt;/a&gt;</code></pre><p>target="_blank" ouvre généralement le lien dans un nouvel onglet. Le contenu personnel du CV n’a pas de correction unique.</p></details></article>
+<article id="tp03"><h3>TP 03 — Améliorer son CV : ancres et tableaux</h3><p>Relier les rubriques du CV et présenter les informations sous forme de tableaux.</p><ol><li>Reprenez le CV du TP02.</li><li>Ajoutez id="formation" au titre Formation et un lien href="#formation" en haut du CV.</li><li>Créez un menu pour Profil, Formation, Compétences et Expériences avec les identifiants correspondants.</li><li>Ajoutez id="haut" à body et un lien Retour en haut.</li><li>Remplacez la présentation de la formation par le tableau ci-dessous. Ajoutez une deuxième formation.</li><li>Ajoutez une première ligne au tableau : Mon parcours de formation, sur trois colonnes avec colspan.</li><li>Ajoutez une rubrique Contact et un lien mailto:.</li><li>Ajoutez le deuxième tableau des compétences avec une cellule Web sur deux lignes.</li><li>Ajoutez au menu une ancre vers Centres d’intérêt.</li></ol><pre><code>&lt;a href="#formation"&gt;Aller à ma formation&lt;/a&gt;
+&lt;h2 id="formation"&gt;Formation&lt;/h2&gt;
+&lt;table&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Année&lt;/th&gt;
+        &lt;th&gt;Formation&lt;/th&gt;
+        &lt;th&gt;Établissement&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;2026 - 2028&lt;/td&gt;
+        &lt;td&gt;BTS SIO&lt;/td&gt;
+        &lt;td&gt;Lycée Louise Michel&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre><details><summary>Correction et explications</summary><pre><code>&lt;tr&gt;
+    &lt;th colspan="3"&gt;Mon parcours de formation&lt;/th&gt;
+&lt;/tr&gt;
+
+&lt;h2 id="contact"&gt;Contact&lt;/h2&gt;
+&lt;p&gt;&lt;a href="mailto:contact@example.com"&gt;contact@example.com&lt;/a&gt;&lt;/p&gt;
+
+&lt;table border="1"&gt;
+    &lt;tr&gt;&lt;th&gt;Type&lt;/th&gt;&lt;th&gt;Compétence&lt;/th&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td rowspan="2"&gt;Web&lt;/td&gt;&lt;td&gt;HTML&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;CSS&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Système&lt;/td&gt;&lt;td&gt;Linux&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</code></pre><p>Exemple complet anonymisé : <a href="tp/cv/tp03/index.html">Voir le résultat dans le navigateur</a> · <a href="tp/cv/tp03/index.html" download>Télécharger index.html</a></p></details></article>
+<article id="tp04"><h3>TP 04 — Mettre en forme son CV avec CSS</h3><p>Créer et relier une feuille CSS externe.</p><ol><li>Reprenez le CV du TP03. Créez style.css dans le même dossier que index.html.</li><li>Ajoutez dans head le lien vers style.css.</li><li>Mettez le titre h1 en bleu foncé, centré, taille 32px.</li><li>Supprimez border="1" des tableaux HTML. Ajoutez la bordure en CSS sur table, th et td, puis fusionnez les bordures.</li><li>Ajoutez class="titre-section" à vos titres h2. Donnez-leur la même couleur.</li><li>Ajoutez une bordure bleue sous le titre Contact à l’aide de #contact. Vérifiez que le lien d’ancre fonctionne toujours.</li></ol><pre><code>&lt;link rel="stylesheet" href="style.css"&gt;</code></pre><details><summary>Correction et explications</summary><pre><code>h1 {
+    color: darkblue;
+    text-align: center;
+    font-size: 32px;
+}
+table, th, td {
+    border: 1px solid black;
+}
+table {
+    border-collapse: collapse;
+}
+.titre-section {
+    color: darkblue;
+}
+#contact {
+    border-bottom: 2px solid darkblue;
+}</code></pre><p><a href="tp/cv/tp04/index.html">Voir le résultat dans le navigateur</a> · <a href="tp/cv/tp04/index.html" download>Télécharger index.html</a> · <a href="tp/cv/tp04/style.css" download>Télécharger style.css</a></p><p class="muted">Exemple HTML anonymisé ; feuille CSS du TP original.</p></details></article>
+<article id="soundwave1"><h3>SoundWave — TP 1 : découvrir CSS pas à pas</h3><p>Un parcours de consolidation pour réviser les sélecteurs simples et les bordures.</p><p>Fichier de départ original : <a href="tp/soundwave/depart/index.html" download>index.html</a></p><ol><li>Créez le dossier SoundWave et ouvrez index.html. Repérez la balise du titre principal, la valeur de href du lien Découvertes et les cellules d’en-tête du classement.</li><li>Créez style.css et reliez-le dans head.</li><li>Donnez au h1 une couleur darkblue, un alignement center et une taille 32px.</li><li>Supprimez border="1" de table, puis appliquez border: 1px solid black aux trois sélecteurs table, th, td.</li><li>Fusionnez les bordures avec border-collapse: collapse sur table.</li><li>Ajoutez class="titre-section" aux trois h2 déjà présents. Donnez-leur la couleur darkblue.</li><li>Ciblez #selection avec border-bottom: 2px solid darkblue. Vérifiez les liens du menu.</li></ol><details><summary>Correction et explications</summary><p>Le titre principal est un h1 ; le lien Découvertes a pour href #decouvertes ; les cellules Rang, Titre et Style sont des th. Les trois h2 deviennent bleus grâce à la classe titre-section. L’identifiant selection sert à la fois au lien et à la règle CSS.</p><p><a href="tp/soundwave/tp1/index.html">Voir le résultat dans le navigateur</a> · <a href="tp/soundwave/tp1/index.html" download>Télécharger index.html</a> · <a href="tp/soundwave/tp1/style.css" download>Télécharger style.css</a></p></details></article>
+<article id="soundwave2"><h3>SoundWave — TP 2 : approfondir CSS et Flexbox</h3><p>Reprendre le TP1, améliorer la présentation puis disposer les cartes côte à côte.</p><p>Point de départ : vos fichiers du TP1 ou <a href="tp/soundwave/tp1/index.html" download>index.html</a> et <a href="tp/soundwave/tp1/style.css" download>style.css</a> corrigés. Placez les deux fichiers dans le même dossier.</p><p>Pour chaque effet : repérez l’élément HTML, choisissez le sélecteur, cherchez la propriété, testez une valeur, observez.</p><h4>Étape A — Présentation</h4><ol><li>Modifiez le fond de body, la couleur du texte et la police.</li><li>Rendez les titres h1 et .titre-section lisibles sur le fond sombre.</li><li>Donnez au header un fond différent, du padding et un alignement centré.</li><li>Donnez aux trois cartes .playlist un fond commun, du padding, des marges et des coins arrondis.</li></ol><h4>Étape B — Flexbox</h4><p>Entourez les trois articles d’un div de classe liste-playlists. Conservez le contenu existant de chaque article. Le titre À découvrir reste en dehors du conteneur.</p><pre><code>&lt;div class="liste-playlists"&gt;
+    &lt;article class="playlist"&gt; ... &lt;/article&gt;
+    &lt;article class="playlist"&gt; ... &lt;/article&gt;
+    &lt;article class="playlist"&gt; ... &lt;/article&gt;
+&lt;/div&gt;</code></pre><p>Appliquez les règles suivantes et réduisez la largeur de Firefox pour observer le passage à la ligne.</p><pre><code>.liste-playlists {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+.playlist {
+    flex: 1 1 180px;
+}</code></pre><ol><li>Pourquoi une seule règle .playlist modifie-t-elle les trois cartes ?</li><li>Pourquoi appliquer display: flex au parent plutôt qu’à chaque article ?</li><li>Quelle propriété CSS avez-vous découverte et quel effet produit-elle ?</li></ol><details><summary>Correction et explications</summary><ol><li>Les trois articles possèdent la même classe playlist.</li><li>Flexbox organise les enfants directs du conteneur liste-playlists ; sur chaque article, il organiserait son propre contenu.</li><li>Par exemple, border-radius arrondit les coins et gap espace les cartes.</li></ol><p><a href="tp/soundwave/tp2/index.html">Voir le résultat dans le navigateur</a> · <a href="tp/soundwave/tp2/index.html" download>Télécharger index.html</a> · <a href="tp/soundwave/tp2/style.css" download>Télécharger style.css</a></p><p class="tip">La correction originale contient aussi quelques personnalisations facultatives. Elles ne constituent pas des connaissances supplémentaires à réviser. Se référer au <a href="index.html#flex">guide de révision</a> pour le périmètre de Flexbox.</p></details></article></section>
+<section id="ressources"><h2>Ressources complémentaires</h2><article><h3>Vos cours et la vidéo</h3><p><a href="https://youtu.be/VHT6uKW1m0Q">Vidéo du cours CSS</a> — pour revoir les explications du cours.</p><h3>Supports de M. Roumanet</h3><p><a href="https://david-roumanet.pages-perso.free.fr/BTS-SIO/Bloc1-Dev/120%20HTML/">HTML</a> — document 120, pages 4 à 8 pour la structure d'une page, puis pages 9 à 15 pour les balises courantes.</p><p><a href="https://david-roumanet.pages-perso.free.fr/BTS-SIO/Bloc1-Dev/130%20CSS/">CSS</a> — document 130, sections B.1 à B.4 pour les règles et sélecteurs, B.3 pour les boîtes ; document 131, section A.4 pour Flexbox uniquement.</p><p class="tip">Les autres chapitres ne sont pas à réviser. CSS Grid, Bootstrap et les formulaires ne font pas partie du périmètre.</p><h3>Documentation et entraînement</h3><ul><li><a href="https://developer.mozilla.org/fr/docs/Web/HTML">MDN — HTML</a></li><li><a href="https://developer.mozilla.org/fr/docs/Web/CSS">MDN — CSS</a></li><li><a href="https://www.w3schools.com/html/html_exercises.asp">W3Schools — exercices HTML</a> (en anglais)</li><li><a href="https://www.w3schools.com/css/css_exercises.asp">W3Schools — exercices CSS</a> (en anglais)</li><li><a href="https://codepen.io/pen/">CodePen</a> — tester un extrait de HTML ou de CSS sans créer de fichier. Pour les pages complètes, utilisez votre éditeur et Firefox.</li></ul></article></section><p><a href="index.html">Retour au guide</a></p></main><footer class="wrap">BTS SIO 1re année · Travaux pratiques HTML et CSS</footer></body></html>
