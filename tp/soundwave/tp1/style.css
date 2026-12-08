@@ -1,0 +1,21 @@
+h1 {
+  color: darkblue;
+  text-align: center;
+  font-size: 32px;
+}
+
+table, th, td {
+  border: 1px solid black;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+.titre-section {
+  color: darkblue;
+}
+
+#selection {
+  border-bottom: 2px solid darkblue;
+}
