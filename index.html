@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Révisions HTML et CSS — BTS SIO 1</title>
+<link rel="stylesheet" href="style.css">
+<script src="demo.js" defer></script>
+</head>
+<body>
+<header class="hero"><div class="wrap"><p class="eyebrow">BTS SIO · 1re année · Bloc 1</p><h1>Révisions HTML &amp; CSS</h1><p>Les connaissances étudiées en cours et en TP, à reprendre progressivement.</p><nav aria-label="Navigation principale"><a href="#niveau1">1. Fondamentaux</a><a href="#niveau2">2. Consolidation</a><a href="#niveau3">3. Maîtrise complète</a><a href="activites.html">Activités et corrigés</a><a href="ressources.html">Ressources et TP</a></nav></div></header>
+<main class="wrap">
+<section class="intro"><h2>Comment réviser ?</h2><p>Commencez par le niveau 1, puis consolidez vos acquis avec le niveau 2, objectif recommandé pour tous. Le niveau 3 complète les connaissances étudiées. Les niveaux sont cumulatifs et ne sont pas des bonus. Les rappels de ce site constituent votre support principal ; les liens sont là pour vous aider si nécessaire.</p><p>Pour pratiquer : créez un fichier <code>index.html</code> et un fichier <code>style.css</code> dans le même dossier. Ouvrez la page dans Firefox, enregistrez vos modifications puis actualisez avec F5. Aucun serveur n’est nécessaire pour ces pages statiques.</p></section>
+<section id="niveau1" class="level"><div class="level-title"><span>01</span><div><h2>Les fondamentaux</h2><p>Les connaissances à maîtriser en priorité.</p></div></div>
+<article id="web"><h3>1.1 — Le fonctionnement du Web</h3>
+<div class="webflow"><div>Client<br><small>Navigateur</small></div><div class="arrows">Requête HTTP(S) →<br>← Réponse HTTP(S)</div><div>Serveur web<br><small>Apache, par exemple</small></div></div>
+<dl><dt>Navigateur</dt><dd>Logiciel qui demande des ressources et interprète le HTML et le CSS (Firefox, Chrome…).</dd><dt>Serveur web</dt><dd>Logiciel qui reçoit les requêtes et renvoie des réponses. Il peut fonctionner sur un ordinateur ordinaire.</dd><dt>DNS et adresse IP</dt><dd>Le DNS permet notamment d’associer un nom de domaine à une adresse IP.</dd><dt>HTTP / HTTPS</dt><dd>Protocole d’échange entre client et serveur. HTTPS protège les échanges avec TLS.</dd><dt>URL</dt><dd>Adresse d’une ressource sur le Web.</dd><dt>HTML / CSS / JavaScript</dt><dd>Structure et contenu / présentation / comportement et interactions.</dd></dl><p class="resource">Pour pratiquer : <a href="activites.html#qcm">diagnostic Web et HTML</a>.</p></article>
+<article id="structure"><h3>1.2 — La structure d’un document HTML</h3>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="fr"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Mon site&lt;/title&gt;
+    &lt;link rel="stylesheet" href="style.css"&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Bienvenue&lt;/h1&gt;
+    &lt;p&gt;Ma première page.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<dl><dt>DOCTYPE</dt><dd>Déclaration d’un document HTML moderne.</dd><dt>html et lang</dt><dd>Élément racine ; lang indique la langue principale.</dd><dt>head</dt><dd>Informations sur le document et ressources nécessaires à la page : meta, title, link, style…</dd><dt>meta charset</dt><dd>Indique l’encodage des caractères. Le fichier doit être enregistré dans cet encodage, généralement UTF-8.</dd><dt>title</dt><dd>Titre du document, affiché notamment dans l’onglet du navigateur.</dd><dt>link / style</dt><dd>Association d’une feuille CSS externe / bloc de CSS intégré.</dd><dt>body</dt><dd>Contenu de la page : titres, paragraphes, images, liens, listes, tableaux…</dd></dl><p class="tip"><strong>À retenir :</strong> title n’est pas h1. Le premier désigne le document, le second un titre du contenu.</p><p class="resource">Pour comprendre : <a href="https://david-roumanet.pages-perso.free.fr/BTS-SIO/Bloc1-Dev/120%20HTML/">M. Roumanet, cours 120 HTML, p. 4–8</a>. Pour pratiquer : <a href="activites.html#qcm">QCM</a>.</p></article>
+<article id="balises"><h3>1.3 — La syntaxe et les balises HTML</h3><pre><code>&lt;a href="contact.html"&gt;Contact&lt;/a&gt;</code></pre><p><code>a</code> est le nom de la balise ; <code>href</code> est un attribut, <code>contact.html</code> sa valeur, et Contact le contenu. La balise fermante commence par /. Les éléments vides (img, br) n’ont pas de balise fermante. Les éléments doivent être correctement imbriqués. L’indentation facilite la lecture.</p><dl><dt>h1 à h6</dt><dd>Titres hiérarchisés.</dd><dt>p / br</dt><dd>Paragraphe / retour à la ligne.</dd><dt>ul / ol / li</dt><dd>Liste à puces / liste numérotée / élément de liste.</dd><dt>a / href</dt><dd>Lien / destination du lien.</dd><dt>img / src / alt</dt><dd>Image / emplacement / texte alternatif.</dd><dt>id / class</dt><dd>Identifiant unique dans la page / classe réutilisable.</dd></dl><pre><code>&lt;h1&gt;Mon CV&lt;/h1&gt;
+&lt;ul&gt;
+  &lt;li&gt;HTML&lt;/li&gt;
+  &lt;li&gt;CSS&lt;/li&gt;
+&lt;/ul&gt;
+&lt;img src="images/photo.jpg" alt="Portrait"&gt;
+&lt;a href="https://example.com"&gt;Un site&lt;/a&gt;</code></pre><p class="resource">Pour comprendre : <a href="https://david-roumanet.pages-perso.free.fr/BTS-SIO/Bloc1-Dev/120%20HTML/">cours 120 HTML, p. 9–14</a>. Pour pratiquer : TP CV et <a href="https://www.w3schools.com/html/html_exercises.asp">exercices HTML (en anglais)</a>.</p></article>
+<article id="tableaux"><h3>1.4 — Les tableaux simples</h3><p><code>table</code> définit le tableau, <code>tr</code> une ligne, <code>th</code> une cellule d’en-tête et <code>td</code> une cellule de données. Le tableau se construit ligne par ligne.</p><div class="split"><pre><code>&lt;table&gt;
+  &lt;tr&gt;&lt;th&gt;Langage&lt;/th&gt;&lt;th&gt;Niveau&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;HTML&lt;/td&gt;&lt;td&gt;Débutant&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</code></pre><div class="render"><table><tr><th>Langage</th><th>Niveau</th></tr><tr><td>HTML</td><td>Débutant</td></tr></table></div></div><p class="resource">Pour pratiquer : <a href="activites.html#html">activités HTML 2 à 6</a>.</p></article>
+<article id="css"><h3>1.5 — Les bases du CSS</h3><pre><code><span class="sel">h1</span> {
+  <span class="prop">color</span>: <span class="val">darkblue</span>;
+  text-align: center;
+  font-size: 32px;
+}</code></pre><p><span class="sel">Sélecteur</span> : éléments ciblés. <span class="prop">Propriété</span> : ce que l’on modifie. <span class="val">Valeur</span> : le réglage choisi. Les accolades délimitent les déclarations, les deux-points séparent propriété et valeur, les points-virgules séparent les déclarations.</p><h4>Relier le HTML au CSS</h4><pre><code>&lt;!-- Dans head --&gt;
+&lt;link rel="stylesheet" href="style.css"&gt;</code></pre><p>rel indique la relation (feuille de style), href son emplacement. Une feuille externe peut être utilisée par plusieurs pages. Le CSS peut aussi être écrit dans <code>&lt;style&gt;</code> dans head, ou directement avec l’attribut style.</p><dl><dt>h2</dt><dd>Tous les titres h2.</dd><dt>.titre-section</dt><dd>Éléments portant class="titre-section".</dd><dt>#formation</dt><dd>Élément portant id="formation".</dd><dt>color / background-color</dt><dd>Couleur du texte / du fond.</dd><dt>font-size / text-align</dt><dd>Taille / alignement du texte.</dd><dt>border: 1px solid black</dt><dd>Épaisseur 1px, trait continu, couleur noire.</dd></dl><p>F12 ouvre les outils de développement. Les modifications dans l’inspecteur ne modifient pas les fichiers sources.</p><p class="resource">Pour comprendre : <a href="https://youtu.be/VHT6uKW1m0Q">votre cours CSS en vidéo</a> ; <a href="https://david-roumanet.pages-perso.free.fr/BTS-SIO/Bloc1-Dev/130%20CSS/">cours 130 CSS, B.1, B.2, B.4.1–3</a>. Pour pratiquer : <a href="activites.html#css">activités CSS 1 à 4 et 6</a>.</p></article></section>
+<section id="niveau2" class="level"><div class="level-title"><span>02</span><div><h2>Consolidation</h2><p>Objectif recommandé pour tous les étudiants.</p></div></div>
+<article id="ancres"><h3>2.1 — Navigation, chemins et ancres</h3><pre><code>&lt;a href="contact.html"&gt;Contact&lt;/a&gt;
+&lt;img src="images/photo.jpg" alt="Portrait"&gt;
+&lt;a href="https://example.com"&gt;Site externe&lt;/a&gt;
+&lt;a href="#formation"&gt;Voir ma formation&lt;/a&gt;
+&lt;h2 id="formation"&gt;Formation&lt;/h2&gt;
+&lt;a href="mailto:contact@example.com"&gt;Écrire un mail&lt;/a&gt;</code></pre><dl><dt>Chemin relatif</dt><dd>contact.html ou images/photo.jpg : à partir du dossier du document dans ces exemples. ../ permet de remonter d’un dossier.</dd><dt>URL complète</dt><dd>https://example.com désigne une ressource par son adresse.</dd><dt>Ancre</dt><dd>href="#formation" pointe vers id="formation". Les noms doivent correspondre exactement.</dd><dt>mailto:</dt><dd>Propose d’ouvrir un logiciel ou service de messagerie.</dd><dt>target="_blank"</dt><dd>Ouvre un nouveau contexte, généralement un onglet.</dd></dl><p class="resource">Pour pratiquer : <a href="activites.html#html">activité HTML 1</a> et TP03 CV.</p></article>
+<article id="fusions"><h3>2.2 — Les fusions de cellules</h3><p><code>colspan</code> étend une cellule sur plusieurs colonnes (horizontalement) ; <code>rowspan</code> sur plusieurs lignes (verticalement). Une case déjà occupée par une cellule fusionnée ne doit pas être recréée.</p><pre><code>&lt;table&gt;
+  &lt;tr&gt;&lt;th colspan="3"&gt;Compétences&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;th&gt;Domaine&lt;/th&gt;&lt;th&gt;Langage&lt;/th&gt;&lt;th&gt;Niveau&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td rowspan="2"&gt;Web&lt;/td&gt;&lt;td&gt;HTML&lt;/td&gt;&lt;td&gt;Débutant&lt;/td&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;CSS&lt;/td&gt;&lt;td&gt;Débutant&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</code></pre><div class="render"><table class="fusion"><tr><th colspan="3">Compétences — colspan="3"</th></tr><tr><th>Domaine</th><th>Langage</th><th>Niveau</th></tr><tr><td rowspan="2">Web<br><small>rowspan="2"</small></td><td>HTML</td><td>Débutant</td></tr><tr><td>CSS</td><td>Débutant</td></tr></table></div><p class="resource">Pour pratiquer : <a href="activites.html#html">activités HTML 7 à 12</a>.</p></article>
+<article id="cascade"><h3>2.3 — Classes, identifiants et priorités CSS</h3><p>Un identifiant doit être unique dans la page ; une classe est réutilisable. Un élément peut avoir les deux. Le point et le dièse sont utilisés dans les sélecteurs CSS, pas dans les valeurs des attributs HTML.</p><pre><code>&lt;h2 id="formation" class="titre-section"&gt;Formation&lt;/h2&gt;
+&lt;h2 id="experiences" class="titre-section"&gt;Expériences&lt;/h2&gt;</code></pre><pre><code>h2 { color: green; }
+.titre-section { color: blue; background-color: lightgray; }
+#formation { color: red; }</code></pre><div class="render cascade-demo"><h4 style="color:red;background:lightgray">Formation</h4><h4 style="color:blue;background:lightgray">Expériences</h4></div><p>Pour les règles ordinaires étudiées ici, sans !important : <strong>#id &gt; .classe &gt; balise</strong>. À spécificité égale, dans ce cadre, la dernière déclaration applicable l’emporte. La priorité se décide propriété par propriété : le fond gris reste appliqué même si l’identifiant change la couleur du texte.</p><h4>Regroupement de sélecteurs</h4><pre><code>table, th, td { border: 1px solid black; }
+table { border-collapse: collapse; }</code></pre><p>La virgule applique la même règle à plusieurs sélecteurs. border-collapse: collapse fusionne les bordures adjacentes d’un tableau.</p><p class="resource">Pour pratiquer : <a href="activites.html#css">activités CSS 5 et 7 à 10</a> et TP04 CSS CV. Pour comprendre : <a href="https://youtu.be/VHT6uKW1m0Q">cours CSS en vidéo</a>.</p></article>
+<article id="proprietes"><h3>2.4 — Les propriétés de mise en forme</h3><dl><dt>color / background-color</dt><dd>Couleur du texte / fond. Nom (white) ou code hexadécimal (#303b56).</dd><dt>font-family</dt><dd>Police : Arial, sans-serif propose Arial puis une police générique.</dd><dt>font-size</dt><dd>Taille : 32px, par exemple.</dd><dt>text-align</dt><dd>Alignement du texte : center, par exemple.</dd><dt>border / border-bottom</dt><dd>Bordure entière / bordure inférieure.</dd><dt>border-collapse</dt><dd>Fusion des bordures voisines du tableau.</dd><dt>border-radius</dt><dd>Arrondi des coins : 10px, par exemple.</dd><dt>margin / padding</dt><dd>Marge extérieure / espace intérieur.</dd></dl><p>px indique une longueur en pixels CSS.</p></article>
+<article id="boite"><h3>2.5 — Le modèle de boîte : margin, border et padding</h3><p>Chaque élément affiché occupe une boîte. Du centre vers l’extérieur : le contenu, le padding (espace entre contenu et bordure), la bordure, puis la marge (espace extérieur à la bordure).</p>
+<div class="boxlab"><div class="lab-visual"><div class="box-stage"><div id="margin-layer" class="margin-layer"><span class="zone-label">margin</span><div id="border-layer" class="border-layer"><div id="padding-layer" class="padding-layer"><span class="zone-label">padding</span><div class="content-layer">Contenu</div></div></div></div></div><div class="legend"><span><i class="swatch m"></i>margin : extérieur</span><span><i class="swatch b"></i>border : bordure</span><span><i class="swatch p"></i>padding : intérieur</span><span><i class="swatch c"></i>contenu</span></div></div><div class="lab-controls"><label for="margin">Margin <output id="margin-out">20 px</output></label><input id="margin" type="range" min="0" max="40" value="20"><label for="border">Border <output id="border-out">4 px</output></label><input id="border" type="range" min="0" max="12" value="4"><label for="padding">Padding <output id="padding-out">20 px</output></label><input id="padding" type="range" min="0" max="40" value="20"><button type="button" id="reset-box">Réinitialiser</button></div></div>
+<pre><code id="box-code">.exemple {
+  width: 140px;
+  margin: 20px;
+  border: 4px solid #9a6b22;
+  padding: 20px;
+}</code></pre><p id="box-width" aria-live="polite">Largeur de la boîte (hors marges) : 188 px. Espace horizontal avec marges : 228 px.</p><p class="tip">Le fond d’un élément ne remplit pas sa marge. Les couleurs du schéma distinguent artificiellement les zones. Dans le modèle content-box par défaut, width définit la largeur du contenu ; padding et border s’y ajoutent.</p><pre><code>.playlist {
+  background-color: #303b56;
+  padding: 16px;
+  margin: 12px 0;
+  border-radius: 10px;
+}</code></pre><p>padding: 16px s’applique aux quatre côtés. margin: 12px 0 signifie 12px en haut et en bas, 0 à gauche et à droite.</p><p class="resource">Pour comprendre : <a href="https://david-roumanet.pages-perso.free.fr/BTS-SIO/Bloc1-Dev/130%20CSS/">cours 130 CSS, B.3.2–3</a>. Pour pratiquer : SoundWave TP1 et TP2 ; <a href="https://www.w3schools.com/css/css_exercises.asp">exercices CSS (marges, padding, bordures)</a>.</p></article></section>
+<section id="niveau3" class="level"><div class="level-title"><span>03</span><div><h2>Maîtrise complète</h2><p>Compléter les connaissances des cours et TP.</p></div></div>
+<article id="semantique"><h3>3.1 — Balises sémantiques et conteneurs</h3><dl><dt>header / nav</dt><dd>En-tête / navigation.</dd><dt>main / section</dt><dd>Contenu principal / regroupement thématique.</dd><dt>article</dt><dd>Contenu autonome, par exemple une carte musicale.</dd><dt>div</dt><dd>Conteneur générique pour regrouper des éléments.</dd></dl><p>Ces balises donnent une structure au contenu, mais ne fixent pas automatiquement leur position. Dans SoundWave, div regroupe les trois articles.</p></article>
+<article id="heritage"><h3>3.2 — L’héritage des styles</h3><pre><code>body { color: white; font-family: Arial, sans-serif; }
+h1 { color: darkblue; }</code></pre><p>Les descendants de body héritent généralement de color et font-family si aucune autre valeur ne leur est attribuée. Le h1 reste bleu foncé car une règle lui donne directement sa couleur. margin et padding ne sont pas hérités.</p></article>
+<article id="flex"><h3>3.3 — Flexbox dans SoundWave</h3><pre><code>&lt;div class="liste-playlists"&gt;
+  &lt;article class="playlist"&gt;Électro&lt;/article&gt;
+  &lt;article class="playlist"&gt;Jazz&lt;/article&gt;
+  &lt;article class="playlist"&gt;Rock&lt;/article&gt;
+&lt;/div&gt;</code></pre><pre><code>.liste-playlists {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.playlist { flex: 1 1 180px; }</code></pre><div class="render"><label for="flex-width">Largeur du conteneur <output id="flex-out">100 %</output></label><input type="range" id="flex-width" min="35" max="100" value="100"><div id="flex-demo" class="flex-demo"><div>Électro</div><div>Jazz</div><div>Rock</div></div></div><dl><dt>display: flex</dt><dd>Sur le parent : organise ses enfants directs sur une ligne par défaut.</dd><dt>gap: 16px</dt><dd>Espace entre les cartes.</dd><dt>flex-wrap: wrap</dt><dd>Autorise leur passage à la ligne si l’espace manque.</dd><dt>flex: 1 1 180px</dt><dd>Sur les enfants : possibilité de grandir (1), de rétrécir (1), taille de départ souhaitée (180px).</dd></dl><p>Appliquer display: flex sur chaque article organiserait son propre contenu, et non les trois cartes entre elles. Le parent commun est essentiel.</p><p class="resource">Pour pratiquer : SoundWave TP2. Pour comprendre : <a href="https://david-roumanet.pages-perso.free.fr/BTS-SIO/Bloc1-Dev/130%20CSS/">cours 131, section A.4 uniquement</a>. CSS Grid n’est pas au programme.</p></article></section>
+<p class="next"><a href="activites.html">Reprendre les activités et leurs corrigés →</a></p></main>
+<footer class="wrap">BTS SIO 1re année · Révisions HTML et CSS · 2026–2027</footer>
+</body></html>
