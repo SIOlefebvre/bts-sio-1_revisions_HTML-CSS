@@ -17,11 +17,11 @@
 B. &lt;a href="#formations"&gt;Formation&lt;/a&gt;
    &lt;h2 id="formation"&gt;Formation&lt;/h2&gt;
 C. &lt;a href="#competences"&gt;Compétences&lt;/a&gt;
-   &lt;h2&gt;Compétences&lt;/h2&gt;</code></pre><details><summary>Afficher la correction</summary><p>A : oui. B : non, formations ≠ formation. C : non, il manque id="competences".</p></details></article><article class="activity"><h3>2 — Lire un tableau HTML</h3><pre><code>&lt;table&gt;
+   &lt;h2&gt;Compétences&lt;/h2&gt;</code></pre><details><summary>Afficher la correction</summary><ol class="activity-questions" type="A"><li><strong>Fonctionne :</strong> <code>href="#formation"</code> correspond à <code>id="formation"</code>.</li><li><strong>Ne fonctionne pas :</strong> <code>formations</code> et <code>formation</code> sont différents.</li><li><strong>Ne fonctionne pas :</strong> il manque <code>id="competences"</code> sur l’élément de destination.</li></ol><p class="tip">Règle : ce qui suit le signe # dans href doit correspondre exactement à un id présent dans la page.</p></details></article><article class="activity"><h3>2 — Lire un tableau HTML</h3><pre><code>&lt;table&gt;
   &lt;tr&gt;&lt;th&gt;Nom&lt;/th&gt;&lt;th&gt;Âge&lt;/th&gt;&lt;/tr&gt;
   &lt;tr&gt;&lt;td&gt;Alex&lt;/td&gt;&lt;td&gt;18&lt;/td&gt;&lt;/tr&gt;
   &lt;tr&gt;&lt;td&gt;Sarah&lt;/td&gt;&lt;td&gt;19&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;</code></pre><ol class="activity-questions"><li>Combien de lignes et de colonnes ?</li><li>Quelle balise désigne une ligne ?</li><li>Quelle balise désigne une cellule d’en-tête ?</li><li>Quelle balise désigne une cellule de données ?</li></ol><details><summary>Afficher la correction</summary><p>3 lignes, 2 colonnes ; tr, th, td.</p></details></article><article class="activity"><h3>3 — Remettre la structure dans le bon ordre</h3><pre><code>&lt;/table&gt;
+&lt;/table&gt;</code></pre><ol class="activity-questions"><li>Combien de lignes et de colonnes ?</li><li>Quelle balise désigne une ligne ?</li><li>Quelle balise désigne une cellule d’en-tête ?</li><li>Quelle balise désigne une cellule de données ?</li></ol><details><summary>Afficher la correction</summary><ol class="activity-questions"><li>3 lignes, 2 colonnes.</li><li><code>&lt;tr&gt;</code> définit une ligne.</li><li><code>&lt;th&gt;</code> définit une cellule d’en-tête.</li><li><code>&lt;td&gt;</code> définit une cellule de données.</li></ol><p class="tip">Attention : une balise td représente une seule cellule, pas une colonne entière.</p><p><strong>Résultat dans le navigateur :</strong></p><div class="table-scroll"><table class="demo"><tr><th>Nom</th><th>Âge</th></tr><tr><td>Alex</td><td>18</td></tr><tr><td>Sarah</td><td>19</td></tr></table></div></details></article><article class="activity"><h3>3 — Remettre la structure dans le bon ordre</h3><pre><code>&lt;/table&gt;
 &lt;td&gt;HTML&lt;/td&gt;
 &lt;tr&gt;
 &lt;table&gt;
@@ -29,12 +29,16 @@ C. &lt;a href="#competences"&gt;Compétences&lt;/a&gt;
   &lt;tr&gt;
     &lt;td&gt;HTML&lt;/td&gt;
   &lt;/tr&gt;
-&lt;/table&gt;</code></pre></details></article><article class="activity"><h3>4 — Du tableau affiché vers le HTML</h3><p>Écrivez le code HTML complet de ce tableau.</p><div class="table-scroll"><table class="demo"><tr><th>Langage</th><th>Niveau</th></tr><tr><td>HTML</td><td>Débutant</td></tr><tr><td>Python</td><td>Intermédiaire</td></tr><tr><td>SQL</td><td>Débutant</td></tr></table></div><details><summary>Afficher la correction</summary><pre><code>&lt;table&gt;
+&lt;/table&gt;</code></pre><p>Le tableau contient la ligne ; la ligne contient la cellule. L’ordre d’ouverture et de fermeture des balises respecte cette imbrication.</p></details></article><article class="activity"><h3>4 — Du tableau affiché vers le HTML</h3><p>Écrivez le code HTML complet de ce tableau.</p><div class="table-scroll"><table class="demo"><tr><th>Langage</th><th>Niveau</th></tr><tr><td>HTML</td><td>Débutant</td></tr><tr><td>Python</td><td>Intermédiaire</td></tr><tr><td>SQL</td><td>Débutant</td></tr></table></div><details><summary>Afficher la correction</summary><pre><code>&lt;table&gt;
   &lt;tr&gt;&lt;th&gt;Langage&lt;/th&gt;&lt;th&gt;Niveau&lt;/th&gt;&lt;/tr&gt;
   &lt;tr&gt;&lt;td&gt;HTML&lt;/td&gt;&lt;td&gt;Débutant&lt;/td&gt;&lt;/tr&gt;
   &lt;tr&gt;&lt;td&gt;Python&lt;/td&gt;&lt;td&gt;Intermédiaire&lt;/td&gt;&lt;/tr&gt;
   &lt;tr&gt;&lt;td&gt;SQL&lt;/td&gt;&lt;td&gt;Débutant&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;</code></pre></details></article><article class="activity"><h3>5 — Combien de balises ?</h3><div class="table-scroll"><table class="demo"><tr><th>Nom</th><th>Âge</th><th>Ville</th></tr><tr><td>Léa</td><td>18</td><td>Grenoble</td></tr><tr><td>Sami</td><td>19</td><td>Échirolles</td></tr></table></div><p>Combien de tr, de th et de td faut-il ?</p><details><summary>Afficher la correction</summary><p>3 tr, 3 th, 6 td.</p></details></article><article class="activity"><h3>6 — Qui contient quoi ?</h3><ol class="activity-questions"><li>Complétez : table contient des …</li><li>Complétez : chaque tr contient des … ou des …</li><li>Peut-on placer directement &lt;td&gt;HTML&lt;/td&gt; dans table ?</li></ol><details><summary>Afficher la correction</summary><p>table contient les lignes tr (directement ou via un groupe de lignes) ; tr contient th ou td. Non, une cellule appartient à une ligne.</p></details></article><article class="activity"><h3>7 — colspan</h3><p>Le titre « Compétences techniques » doit occuper trois colonnes. Complétez.</p><pre><code>________
+&lt;/table&gt;</code></pre><p>Il s’agit d’une solution possible. Votre indentation peut être différente, tant que les balises sont correctement imbriquées.</p></details></article><article class="activity"><h3>5 — Combien de balises ?</h3><div class="table-scroll"><table class="demo"><tr><th>Nom</th><th>Âge</th><th>Ville</th></tr><tr><td>Léa</td><td>18</td><td>Grenoble</td></tr><tr><td>Sami</td><td>19</td><td>Échirolles</td></tr></table></div><p>Combien de tr, de th et de td faut-il ?</p><details><summary>Afficher la correction</summary><ul><li><code>&lt;tr&gt;</code> : 3 lignes.</li><li><code>&lt;th&gt;</code> : 3 cellules dans la ligne d’en-tête.</li><li><code>&lt;td&gt;</code> : 6 cellules de données.</li></ul><p>Pourquoi 6 td ? 2 lignes de données × 3 cellules par ligne = 6.</p></details></article><article class="activity"><h3>6 — Qui contient quoi ?</h3><ol class="activity-questions"><li>Complétez : table contient des …</li><li>Complétez : chaque tr contient des … ou des …</li><li>Peut-on placer directement &lt;td&gt;HTML&lt;/td&gt; dans table ?</li></ol><details><summary>Afficher la correction</summary><p>table contient les lignes tr (directement ou via un groupe de lignes) ; tr contient th ou td. Non, une cellule appartient à une ligne.</p><p>Voici un exemple d’imbrication correcte :</p><pre><code>&lt;table&gt;
+  &lt;tr&gt;
+    &lt;td&gt;HTML&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</code></pre></details></article><article class="activity"><h3>7 — colspan</h3><p>Le titre « Compétences techniques » doit occuper trois colonnes. Complétez.</p><pre><code>________
   &lt;tr&gt;
     &lt;th ________="3"&gt;Compétences techniques&lt;/th&gt;
   ________
@@ -44,7 +48,7 @@ C. &lt;a href="#competences"&gt;Compétences&lt;/a&gt;
 ________</code></pre><ol class="activity-questions"><li>La fusion est-elle horizontale ou verticale ?</li><li>Combien de colonnes ?</li></ol><details><summary>Afficher la correction</summary><pre><code>&lt;table&gt;
   &lt;tr&gt;&lt;th colspan="3"&gt;Compétences techniques&lt;/th&gt;&lt;/tr&gt;
   &lt;tr&gt;&lt;th&gt;Langage&lt;/th&gt;&lt;th&gt;Domaine&lt;/th&gt;&lt;th&gt;Niveau&lt;/th&gt;&lt;/tr&gt;
-&lt;/table&gt;</code></pre><p>Horizontale, 3 colonnes.</p></details></article><article class="activity"><h3>8 — rowspan</h3><p>La cellule Web doit occuper les lignes HTML et CSS.</p><pre><code>&lt;table&gt;
+&lt;/table&gt;</code></pre><p>Horizontale, 3 colonnes.</p><p><code>colspan="3"</code> permet à une seule cellule de s’étendre horizontalement sur trois colonnes.</p><p><strong>Résultat dans le navigateur :</strong></p><div class="table-scroll"><table class="demo fusion"><tr><th colspan="3">Compétences techniques</th></tr><tr><th>Langage</th><th>Domaine</th><th>Niveau</th></tr></table></div></details></article><article class="activity"><h3>8 — rowspan</h3><p>La cellule Web doit occuper les lignes HTML et CSS.</p><pre><code>&lt;table&gt;
   &lt;tr&gt;&lt;th&gt;Domaine&lt;/th&gt;&lt;th&gt;Langage&lt;/th&gt;&lt;th&gt;Niveau&lt;/th&gt;&lt;/tr&gt;
   ________
     &lt;td ________="2"&gt;Web&lt;/td&gt;
@@ -58,12 +62,20 @@ ________</code></pre><p>Pourquoi seulement deux cellules écrites dans la deuxi�
   &lt;tr&gt;&lt;th&gt;Domaine&lt;/th&gt;&lt;th&gt;Langage&lt;/th&gt;&lt;th&gt;Niveau&lt;/th&gt;&lt;/tr&gt;
   &lt;tr&gt;&lt;td rowspan="2"&gt;Web&lt;/td&gt;&lt;td&gt;HTML&lt;/td&gt;&lt;td&gt;Débutant&lt;/td&gt;&lt;/tr&gt;
   &lt;tr&gt;&lt;td&gt;CSS&lt;/td&gt;&lt;td&gt;Débutant&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;</code></pre><p>Web occupe déjà la première place des deux lignes.</p></details></article><article class="activity"><h3>9 — Trouver et corriger les erreurs</h3><pre><code>&lt;table&gt;
+&lt;/table&gt;</code></pre><p>Web occupe déjà la première place des deux lignes.</p><p><strong>Résultat dans le navigateur :</strong></p><div class="table-scroll"><table class="demo fusion"><tr><th>Domaine</th><th>Langage</th><th>Niveau</th></tr><tr><td rowspan="2">Web</td><td>HTML</td><td>Débutant</td></tr><tr><td>CSS</td><td>Débutant</td></tr></table></div></details></article><article class="activity"><h3>9 — Trouver et corriger les erreurs</h3><pre><code>&lt;table&gt;
   &lt;tr&gt;&lt;td rowspan="2"&gt;Web&lt;/td&gt;&lt;td&gt;HTML&lt;/td&gt;&lt;/tr&gt;
   &lt;tr&gt;&lt;td&gt;Web&lt;/td&gt;&lt;td&gt;CSS&lt;/td&gt;&lt;/tr&gt;
-&lt;table&gt;</code></pre><details><summary>Afficher la correction</summary><p>Supprimer le deuxième &lt;td&gt;Web&lt;/td&gt; et remplacer la dernière balise par &lt;/table&gt;.</p></details></article><article class="activity"><h3>10 — Compléter l’attribut</h3><p>Une cellule occupe 3 colonnes ; une autre 2 lignes.</p><pre><code>&lt;th ________&gt;Titre&lt;/th&gt;
+&lt;table&gt;</code></pre><details><summary>Afficher la correction</summary><p>Supprimer le deuxième &lt;td&gt;Web&lt;/td&gt; et remplacer la dernière balise par &lt;/table&gt;.</p><p>Avec rowspan, la cellule fusionnée ne doit pas être répétée dans la ligne suivante.</p><p><strong>Code complet corrigé :</strong></p><pre><code>&lt;table&gt;
+  &lt;tr&gt;
+    &lt;td rowspan="2"&gt;Web&lt;/td&gt;
+    &lt;td&gt;HTML&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;CSS&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</code></pre><p><strong>Résultat dans le navigateur :</strong></p><div class="table-scroll"><table class="demo fusion"><tr><td rowspan="2">Web</td><td>HTML</td></tr><tr><td>CSS</td></tr></table></div></details></article><article class="activity"><h3>10 — Compléter l’attribut</h3><p>Une cellule occupe 3 colonnes ; une autre 2 lignes.</p><pre><code>&lt;th ________&gt;Titre&lt;/th&gt;
 &lt;td ________&gt;Web&lt;/td&gt;</code></pre><details><summary>Afficher la correction</summary><pre><code>&lt;th colspan="3"&gt;Titre&lt;/th&gt;
-&lt;td rowspan="2"&gt;Web&lt;/td&gt;</code></pre></details></article><article class="activity"><h3>11 — Modifier un tableau existant</h3><p>2026 doit apparaître une seule fois et occuper les deux lignes.</p><pre><code>&lt;table&gt;
+&lt;td rowspan="2"&gt;Web&lt;/td&gt;</code></pre><p><strong>Astuce :</strong> col signifie colonne et row signifie ligne. colspan fusionne des cellules horizontalement ; rowspan les fusionne verticalement.</p></details></article><article class="activity"><h3>11 — Modifier un tableau existant</h3><p>2026 doit apparaître une seule fois et occuper les deux lignes.</p><pre><code>&lt;table&gt;
   &lt;tr&gt;&lt;th&gt;Année&lt;/th&gt;&lt;th&gt;Ville&lt;/th&gt;&lt;th&gt;Population&lt;/th&gt;&lt;/tr&gt;
   &lt;tr&gt;&lt;td&gt;2026&lt;/td&gt;&lt;td&gt;Grenoble&lt;/td&gt;&lt;td&gt;160 000&lt;/td&gt;&lt;/tr&gt;
   &lt;tr&gt;&lt;td&gt;2026&lt;/td&gt;&lt;td&gt;Lyon&lt;/td&gt;&lt;td&gt;520 000&lt;/td&gt;&lt;/tr&gt;
@@ -71,13 +83,77 @@ ________</code></pre><p>Pourquoi seulement deux cellules écrites dans la deuxi�
   &lt;tr&gt;&lt;th&gt;Année&lt;/th&gt;&lt;th&gt;Ville&lt;/th&gt;&lt;th&gt;Population&lt;/th&gt;&lt;/tr&gt;
   &lt;tr&gt;&lt;td rowspan="2"&gt;2026&lt;/td&gt;&lt;td&gt;Grenoble&lt;/td&gt;&lt;td&gt;160 000&lt;/td&gt;&lt;/tr&gt;
   &lt;tr&gt;&lt;td&gt;Lyon&lt;/td&gt;&lt;td&gt;520 000&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;</code></pre></details></article><article class="activity"><h3>12 — Construire avec colspan et rowspan</h3><p>Reproduisez ce tableau en HTML.</p><div class="table-scroll"><table class="demo"><tr><th colspan="3">Compétences techniques</th></tr><tr><th>Domaine</th><th>Langage</th><th>Niveau</th></tr><tr><td rowspan="2">Web</td><td>HTML</td><td>Débutant</td></tr><tr><td>CSS</td><td>Débutant</td></tr><tr><td>Programmation</td><td>Python</td><td>Intermédiaire</td></tr></table></div><details><summary>Afficher la correction</summary><pre><code>&lt;table&gt;
+&lt;/table&gt;</code></pre><p>Attribut utilisé : <code>rowspan</code>. Valeur : <code>2</code>. Il faut supprimer la deuxième cellule contenant 2026.</p><p><strong>Résultat dans le navigateur :</strong></p><div class="table-scroll"><table class="demo fusion"><tr><th>Année</th><th>Ville</th><th>Population</th></tr><tr><td rowspan="2">2026</td><td>Grenoble</td><td>160 000</td></tr><tr><td>Lyon</td><td>520 000</td></tr></table></div></details></article><article class="activity"><h3>12 — Construire avec colspan et rowspan</h3><p>Reproduisez ce tableau en HTML.</p><div class="table-scroll"><table class="demo"><tr><th colspan="3">Compétences techniques</th></tr><tr><th>Domaine</th><th>Langage</th><th>Niveau</th></tr><tr><td rowspan="2">Web</td><td>HTML</td><td>Débutant</td></tr><tr><td>CSS</td><td>Débutant</td></tr><tr><td>Programmation</td><td>Python</td><td>Intermédiaire</td></tr></table></div><details><summary>Afficher la correction</summary><pre><code>&lt;table&gt;
   &lt;tr&gt;&lt;th colspan="3"&gt;Compétences techniques&lt;/th&gt;&lt;/tr&gt;
   &lt;tr&gt;&lt;th&gt;Domaine&lt;/th&gt;&lt;th&gt;Langage&lt;/th&gt;&lt;th&gt;Niveau&lt;/th&gt;&lt;/tr&gt;
   &lt;tr&gt;&lt;td rowspan="2"&gt;Web&lt;/td&gt;&lt;td&gt;HTML&lt;/td&gt;&lt;td&gt;Débutant&lt;/td&gt;&lt;/tr&gt;
   &lt;tr&gt;&lt;td&gt;CSS&lt;/td&gt;&lt;td&gt;Débutant&lt;/td&gt;&lt;/tr&gt;
   &lt;tr&gt;&lt;td&gt;Programmation&lt;/td&gt;&lt;td&gt;Python&lt;/td&gt;&lt;td&gt;Intermédiaire&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;</code></pre></details></article><article class="activity"><h3>Suite de l’activité 12</h3><p>Ajoutez une ligne Web | JavaScript | Débutant, puis Base de données | SQL | Débutant. Ajoutez un titre Mon CV technique occupant les trois colonnes.</p><details><summary>Afficher la correction</summary><p>Le rowspan de Web passe à 3. Ajouter une ligne JavaScript sans répéter la cellule Web, puis une ligne à trois cellules pour SQL. Le titre utilise colspan="3".</p></details></article></section><section id="css"><h2>CSS — Premiers pas</h2><article class="activity"><h3>1 — HTML ou CSS ?</h3><p>Créer un titre ; changer sa couleur ; créer un lien ; centrer du texte ; créer un paragraphe.</p><details><summary>Afficher la correction</summary><p>HTML ; CSS ; HTML ; CSS ; HTML.</p></details></article><article class="activity"><h3>2 — Lire une règle CSS</h3><pre><code>h1 {
+&lt;/table&gt;</code></pre><p>Le titre du tableau occupe trois colonnes grâce à colspan. La cellule Web occupe deux lignes grâce à rowspan ; elle n’est pas répétée sur la ligne CSS.</p></details></article><article class="activity"><h3>Suite de l’activité 12</h3><p>Ajoutez une ligne Web | JavaScript | Débutant, puis Base de données | SQL | Débutant. Ajoutez un titre Mon CV technique occupant les trois colonnes.</p><details><summary>Afficher la correction</summary><p>Le rowspan de Web passe à 3. Ajouter une ligne JavaScript sans répéter la cellule Web, puis une ligne à trois cellules pour SQL. Le titre utilise colspan="3".</p><p><strong>Solution complète :</strong></p><pre><code>&lt;table&gt;
+  &lt;tr&gt;
+    &lt;th colspan="3"&gt;Mon CV technique&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Domaine&lt;/th&gt;
+    &lt;th&gt;Langage&lt;/th&gt;
+    &lt;th&gt;Niveau&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td rowspan="3"&gt;Web&lt;/td&gt;
+    &lt;td&gt;HTML&lt;/td&gt;
+    &lt;td&gt;Débutant&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;CSS&lt;/td&gt;
+    &lt;td&gt;Débutant&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;JavaScript&lt;/td&gt;
+    &lt;td&gt;Débutant&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Base de données&lt;/td&gt;
+    &lt;td&gt;SQL&lt;/td&gt;
+    &lt;td&gt;Débutant&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Programmation&lt;/td&gt;
+    &lt;td&gt;Python&lt;/td&gt;
+    &lt;td&gt;Intermédiaire&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</code></pre><p><strong>Résultat dans le navigateur :</strong></p><div class="table-scroll"><table class="demo fusion">
+  <tr>
+    <th colspan="3">Mon CV technique</th>
+  </tr>
+  <tr>
+    <th>Domaine</th>
+    <th>Langage</th>
+    <th>Niveau</th>
+  </tr>
+  <tr>
+    <td rowspan="3">Web</td>
+    <td>HTML</td>
+    <td>Débutant</td>
+  </tr>
+  <tr>
+    <td>CSS</td>
+    <td>Débutant</td>
+  </tr>
+  <tr>
+    <td>JavaScript</td>
+    <td>Débutant</td>
+  </tr>
+  <tr>
+    <td>Base de données</td>
+    <td>SQL</td>
+    <td>Débutant</td>
+  </tr>
+  <tr>
+    <td>Programmation</td>
+    <td>Python</td>
+    <td>Intermédiaire</td>
+  </tr>
+</table></div></details></article></section><section id="css"><h2>CSS — Premiers pas</h2><article class="activity"><h3>1 — HTML ou CSS ?</h3><p>Créer un titre ; changer sa couleur ; créer un lien ; centrer du texte ; créer un paragraphe.</p><details><summary>Afficher la correction</summary><p>HTML ; CSS ; HTML ; CSS ; HTML.</p></details></article><article class="activity"><h3>2 — Lire une règle CSS</h3><pre><code>h1 {
   color: darkblue;
   text-align: center;
 }</code></pre><ol class="activity-questions"><li>Quel élément est ciblé ?</li><li>Quelles sont les propriétés, leurs valeurs et leurs effets ?</li></ol><details><summary>Afficher la correction</summary><p>Tous les h1 ; color = darkblue (texte bleu foncé), text-align = center (texte centré).</p></details></article><article class="activity"><h3>3 — Compléter une règle CSS</h3><p>Complétez avec white, center, 32px.</p><pre><code>h1 {
@@ -143,7 +219,7 @@ margin: 5px 15px;</code></pre><ol class="activity-questions"><li>Quelle valeur c
 }</code></pre><ol class="activity-questions"><li>De quel côté ajoute-t-on 25px de marge ?</li><li>Quelle propriété ajouter pour prévoir 10px de marge en haut ?</li><li>Quel est le nom de la propriété pour la marge à droite ?</li></ol><details><summary>Afficher la correction</summary><ol><li>À gauche.</li><li><code>margin-top: 10px;</code></li><li>margin-right.</li></ol></details></article>
 <article class="activity" id="css2-11"><h3>11 — Lire une écriture raccourcie</h3><pre><code>.playlist {
   margin: 10px 20px;
-}</code></pre><ol class="activity-questions"><li>Quelle est la marge en haut et en bas ?</li><li>Quelle est la marge à gauche et à droite ?</li><li>Expliquez <code>margin: 12px;</code>, <code>margin: 5px 15px 20px;</code> et <code>margin: 5px 10px 15px 20px;</code>.</li><li>Écrivez une déclaration pour : haut 5px, droite 10px, bas 15px, gauche 20px.</li><li>Les raccourcis padding suivent-ils le même ordre ?</li></ol><details><summary>Afficher la correction</summary><ol><li>10px.</li><li>20px.</li><li>12px : les quatre côtés ; 5px 15px 20px : haut 5, gauche/droite 15, bas 20 ; 5px 10px 15px 20px : haut 5, droite 10, bas 15, gauche 20.</li><li><code>margin: 5px 10px 15px 20px;</code></li><li>Oui.</li></ol></details></article>
+}</code></pre><ol class="activity-questions"><li>Quelle est la marge en haut et en bas ?</li><li>Quelle est la marge à gauche et à droite ?</li><li>Expliquez <code>margin: 12px;</code>, <code>margin: 5px 15px 20px;</code> et <code>margin: 5px 10px 15px 20px;</code>.</li><li>Écrivez une déclaration pour : haut 5px, droite 10px, bas 15px, gauche 20px.</li><li>Les raccourcis padding suivent-ils le même ordre ?</li></ol><details><summary>Afficher la correction</summary><ol><li>10px.</li><li>20px.</li><li>12px : les quatre côtés ; 5px 15px 20px : haut 5, gauche/droite 15, bas 20 ; 5px 10px 15px 20px : haut 5, droite 10, bas 15, gauche 20.</li><li><code>margin: 5px 10px 15px 20px;</code></li><li>Oui.</li></ol><p class="tip">Pour retenir l’ordre des quatre valeurs : partez du haut puis tournez dans le sens des aiguilles d’une montre (haut → droite → bas → gauche).</p></details></article>
 <article class="activity" id="css2-12"><h3>12 — Repérer le parent et ses enfants</h3><pre><code>&lt;section&gt;
   &lt;h2&gt;À découvrir&lt;/h2&gt;
   &lt;div class="liste-playlists"&gt;
