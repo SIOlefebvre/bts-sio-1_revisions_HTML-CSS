@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Récapitulatif</title></head>
+<body>
+<h1>Informations reçues</h1>
+<p>Simulation : aucune inscription n'est enregistrée.</p>
+<table border="1"><thead><tr><th scope="col">Information</th><th scope="col">Valeur reçue</th></tr></thead><tbody id="donnees"></tbody></table>
+<p><a href="index.html">Retour au formulaire</a></p>
+<script>
+// Code fourni : il affiche tous les paramètres reçus dans l'URL.
+const params = new URLSearchParams(location.search);
+for (const [nom, valeur] of params) {
+  const ligne = document.createElement('tr');
+  for (const texte of [nom, valeur]) {
+    const cellule = document.createElement('td');
+    cellule.textContent = texte;
+    ligne.appendChild(cellule);
+  }
+  document.getElementById('donnees').appendChild(ligne);
+}
+</script>
+</body></html>

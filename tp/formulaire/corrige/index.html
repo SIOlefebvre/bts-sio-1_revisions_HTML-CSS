@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inscription à la médiathèque</title>
+</head>
+<body>
+  <h1>Inscription à la médiathèque</h1>
+  <form action="resultat.html" method="get">
+    <p>
+        <label for="nom">Nom :</label>
+        <input id="nom" type="text" name="nom" required>
+    </p>
+    <p>
+        <label for="prenom">Prénom :</label>
+        <input id="prenom" type="text" name="prenom" maxlength="30" required>
+    </p>
+    <p>
+        <label for="email">Email :</label>
+        <input id="email" type="email" name="email" required>
+    </p>
+    <p>
+        <label for="age">Âge :</label>
+        <input id="age" type="number" name="age" min="1" max="120" required>
+    </p>
+    <p>
+        <label for="abonnement">Abonnement :</label>
+        <select id="abonnement" name="abonnement">
+            <option value="etudiant">Étudiant</option>
+            <option value="adulte">Adulte</option>
+            <option value="senior">Senior</option>
+        </select>
+    </p>
+    <p>
+        <label for="commentaire">Commentaire :</label>
+        <textarea id="commentaire" name="commentaire" rows="4" cols="35"></textarea>
+    </p>
+    <button type="reset">Réinitialiser</button>
+    <p>
+        <label for="naissance">Date de naissance :</label>
+        <input type="date" id="naissance" name="naissance">
+    </p>
+    <button type="submit">S'inscrire</button>
+  </form>
+</body>
+</html>
