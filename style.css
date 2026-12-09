@@ -39,8 +39,7 @@
 .toc-backtop{margin-top:13px;border-top:1px solid #dce3eb;padding-top:10px!important;font-weight:650;color:#526174!important}
 .mobile-toc{display:none}
 .revision-site [id]{scroll-margin-top:calc(var(--sitebar-height) + 15px)}
-.revision-site html{scroll-padding-top:0}
-html:has(body.revision-site){scroll-padding-top:0}
+html{scroll-padding-top:0}
 .revision-site .reading-main [id]:target{outline:2px solid #80acc4;outline-offset:3px}
 .revision-site .reading-main section[id]:target{outline:0}
 .revision-site .reading-main:focus{outline:none}
@@ -65,3 +64,24 @@ html:has(body.revision-site){scroll-padding-top:0}
 @media(max-width:480px){.reading-layout{padding:0 12px}.sitebar-inner{padding:0 8px}.site-pages a{font-size:.76rem;padding:8px 3px}.reading-prefix{display:none}.revision-site .hero .wrap{padding:0 13px}.revision-site .hero h1{font-size:1.65rem}.site-context{padding:5px 0}.reading-position{font-size:.72rem}}
 @media print{.sitebar,.page-sidebar,.skip-site{display:none!important}.reading-layout{display:block;padding:0}.reading-main.wrap{max-width:none}.revision-site .hero{background:white;color:#202b3d}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+
+/* Ajustements : largeur de lecture, débordements et navigation responsive */
+.reading-main > section,.reading-main article,.reading-main .notion{min-width:0;max-width:100%}
+.reading-main p,.reading-main li,.reading-main dd,.reading-main dt{overflow-wrap:break-word}
+.reading-main pre,.reading-main .lesson-figure,.reading-main .render{max-width:100%;min-width:0}
+.reading-main .property-example>div,.reading-main .property-example iframe,.reading-main .split>pre{min-width:0}
+.reading-main .property-example iframe,.reading-main img,.reading-main svg:not(.lesson-svg){max-width:100%}
+.reading-main .tp-downloads{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+.reading-main .tp-downloads a{overflow-wrap:anywhere}
+.reading-main .table-scroll{overflow-x:auto;max-width:100%}
+.reading-main .table-scroll table{margin:0}
+.reading-main .shared-pages{flex-wrap:wrap}
+.reading-main .shared-pages code{min-width:0;overflow-wrap:anywhere}
+.reading-main .lab-controls{min-width:min(100%,180px)}
+.reading-main .box-stage{max-width:100%}
+.reading-layout{grid-template-columns:clamp(195px,19vw,245px) minmax(0,1fr);gap:22px}
+.site-pages a{min-width:0}
+.reading-position{min-height:1.4em}
+@media(min-width:981px) and (max-width:1150px){.reading-layout{gap:16px;padding:0 16px}.reading-main article,.reading-main .intro{padding:18px}}
+@media(max-width:600px){.reading-main article,.reading-main .intro{padding:14px}.reading-main .boxlab{padding:8px}.reading-main .lab-visual{min-width:0;max-width:100%}.reading-main .property-example iframe{flex-basis:100%}.reading-main .table-cells{gap:4px}.reading-main .cell-ex{padding:4px}.reading-main .cell-ex code{font-size:.72rem}.reading-main .shared-css-diagram{padding:8px}}
+@media print{.reading-main .table-scroll{overflow:visible}}
