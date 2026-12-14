@@ -403,17 +403,59 @@ th { background-color: #303b56; color: white; }</code></pre><p><code>margin-bott
 <section class="notion"><h4>Les trois questions de la fiche de classe</h4><ol><li>Si je remplace main par div, que change-t-il à l’écran, sans CSS particulier ?</li><li>Est-ce que nav crée automatiquement un menu horizontal ?</li><li>Peut-on placer plusieurs section dans main ?</li></ol><details><summary>Afficher les réponses de la fiche</summary><ol><li>Rien de particulier visuellement ; le rôle de la balise change.</li><li>Non : nav donne un rôle à la zone de navigation. On utilise le CSS pour contrôler la présentation du menu.</li><li>Oui, chaque section peut correspondre à un thème différent.</li></ol></details></section>
 <p class="tip"><strong>À retenir :</strong> HTML décrit ce qu’est chaque élément et la structure du document ; CSS définit comment il apparaît à l’écran.</p>
 <p class="resource">Pour approfondir : <a href="https://developer.mozilla.org/fr/docs/Web/HTML/Element">MDN, référence des éléments HTML</a> ; <a href="https://david-roumanet.pages-perso.free.fr/BTS-SIO/Bloc1-Dev/130%20CSS/">M. Roumanet, B1-DEV 131, section A.2, pages 4 et 5</a>. Pour pratiquer : <a href="ressources.html#soundwave2">SoundWave TP2</a>.</p><section class="notion"><h4>Un même conteneur peut avoir plusieurs usages</h4><p>Dans SoundWave, section organise une rubrique thématique, article décrit une playlist autonome, et div sert de conteneur commun à plusieurs articles. Utiliser une classe sur ces balises ne change pas leur signification HTML : la classe sert notamment à les sélectionner en CSS.</p><p>Une page d’événements peut contenir plusieurs sections, plusieurs articles et plusieurs zones nav si leurs rôles le justifient. Une balise header n’est pas le head du document : header appartient au contenu de la page, tandis que head fournit les informations sur le document.</p></section></article>
-<article id="heritage"><h3>3.2 — L’héritage des styles</h3><pre><code>body { color: white; font-family: Arial, sans-serif; }
-h1 { color: darkblue; }</code></pre><p>Les descendants de body héritent généralement de color et font-family si aucune autre valeur ne leur est attribuée. Le h1 reste bleu foncé car une règle lui donne directement sa couleur. margin et padding ne sont pas hérités.</p><section class="notion"><h4>Ne pas confondre héritage et spécificité</h4><p>Si body définit une couleur, un paragraphe sans couleur propre peut en hériter. Un h1 auquel une règle donne directement une couleur garde cette couleur : il n’hérite pas de la couleur du body. Il ne faut pas dire que body et h1 sont en conflit de spécificité : les deux sélecteurs ciblent des éléments différents.</p><pre><code>body { color: white; font-family: Arial, sans-serif; }
-h1 { color: darkblue; }</code></pre><p>Le changement de couleur de body dans le TP2 ne changeait donc pas nécessairement tous les titres. Le fond, les marges, le padding et les bordures ne sont pas hérités de la même manière que color et font-family.</p></section><section class="notion"><h4>Un fond visible n’est pas forcément hérité</h4><p>Les enfants peuvent paraître sur le fond du parent parce que leur propre fond est transparent. Cela ne signifie pas que background-color est hérité. En revanche, la couleur du texte et la police peuvent être héritées.</p><div class="ex-pair"><div><p class="ex-label">HTML</p><pre><code>&lt;section&gt;
+<article id="heritage"><h3>3.2 — Comprendre l’héritage des styles CSS</h3>
+<p>En HTML, les éléments sont souvent placés à l’intérieur d’autres éléments. On parle d’éléments parents et d’éléments enfants. En CSS, certaines propriétés définies sur un parent sont automatiquement transmises à ses enfants, puis à leurs descendants, lorsqu’aucune autre valeur ne leur est attribuée. C’est ce qu’on appelle <strong>l’héritage</strong>.</p>
+<section class="notion"><h4>Comprendre l’héritage avec un exemple</h4><div class="ex-pair"><div><p class="ex-label">HTML</p><pre><code>&lt;section&gt;
   &lt;h2&gt;Agenda&lt;/h2&gt;
   &lt;p&gt;Prochain concert&lt;/p&gt;
-&lt;/section&gt;</code></pre><p class="ex-label">CSS</p><pre><code>section { background-color: lightgray; color: darkblue; padding: 12px; }
-h2 { color: green; }</code></pre></div><div><p class="ex-label">Fond du parent et couleurs du texte</p><iframe class="ex-result" sandbox title="Fond du parent et couleurs du texte" style="height:145px" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;fr&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;style&gt;body{font-family:Arial,sans-serif;margin:12px;color:#26384b} section { background-color: lightgray; color: darkblue; padding: 12px; }
-h2 { color: green; }&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;section&gt;
+&lt;/section&gt;</code></pre><p class="ex-label">CSS</p><pre><code>section {
+  color: darkblue;
+  font-family: Arial, sans-serif;
+  background-color: lightgray;
+  padding: 12px;
+}
+h2 {
+  color: green;
+}</code></pre></div><div><p class="ex-label">Résultat dans le navigateur</p><iframe class="ex-result" sandbox title="Exemple d’héritage des couleurs et de la police" style="height:175px" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;fr&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;style&gt;section {
+  color: darkblue;
+  font-family: Arial, sans-serif;
+  background-color: lightgray;
+  padding: 12px;
+}
+h2 {
+  color: green;
+}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;section&gt;
   &lt;h2&gt;Agenda&lt;/h2&gt;
   &lt;p&gt;Prochain concert&lt;/p&gt;
-&lt;/section&gt;&lt;/body&gt;&lt;/html&gt;"></iframe></div></div><p>Le paragraphe hérite du bleu foncé ; le titre a une couleur verte définie directement. Le fond gris est celui de la section. Son padding entoure son contenu ; il n’ajoute pas automatiquement le même padding à chaque enfant.</p></section></article>
+&lt;/section&gt;&lt;/body&gt;&lt;/html&gt;"></iframe></div></div>
+<p>Dans cet exemple, <code>section</code> est le parent de <code>h2</code> et de <code>p</code>.</p><ul><li>Le paragraphe est bleu foncé : aucune règle ne définit sa couleur directement, il hérite donc de celle de la section.</li><li>Le titre est vert : une règle définit directement sa couleur, il n’utilise donc pas la couleur héritée.</li><li>Les deux textes héritent de la police définie sur la section (Arial, ou une police sans empattement si Arial est indisponible).</li><li>Le fond gris appartient à la section.</li></ul></section>
+<section class="notion"><h4>Toutes les propriétés ne sont pas héritées</h4><div class="table-scroll"><table class="demo"><thead><tr><th>Propriété CSS</th><th>Héritée par défaut ?</th></tr></thead><tbody><tr><td><code>color</code></td><td>Oui</td></tr><tr><td><code>font-family</code></td><td>Oui</td></tr><tr><td><code>font-size</code></td><td>Oui</td></tr><tr><td><code>background-color</code></td><td>Non</td></tr><tr><td><code>margin</code></td><td>Non</td></tr><tr><td><code>padding</code></td><td>Non</td></tr><tr><td><code>border</code></td><td>Non</td></tr></tbody></table></div><p>Pourquoi voit-on le fond gris derrière le titre et le paragraphe ? Leur arrière-plan est transparent par défaut : on voit donc le fond de la section à travers eux. <strong>Ce n’est pas de l’héritage.</strong></p><p>De même, <code>padding: 12px</code> ajoute un espace entre les bords de la section et son contenu. Il ne donne pas un padding de 12 pixels à chaque enfant.</p></section>
+<section class="notion"><h4>Ne pas confondre héritage et spécificité</h4><p>La spécificité intervient lorsque plusieurs règles CSS ciblent directement le même élément et proposent des valeurs différentes pour une même propriété.</p><p>Reprenons le même HTML. Conservons la règle <code>section</code> et remplaçons la règle du titre par ces deux règles :</p><div class="ex-pair"><div><p class="ex-label">CSS des titres</p><pre><code>h2 {
+  color: green;
+}
+section h2 {
+  color: purple;
+}</code></pre></div><div><p class="ex-label">Résultat dans le navigateur</p><iframe class="ex-result" sandbox title="Exemple de spécificité : titre violet" style="height:175px" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;fr&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;style&gt;section {
+  color: darkblue;
+  font-family: Arial, sans-serif;
+  background-color: lightgray;
+  padding: 12px;
+}
+h2 {
+  color: green;
+}
+h2 {
+  color: green;
+}
+section h2 {
+  color: purple;
+}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;section&gt;
+  &lt;h2&gt;Agenda&lt;/h2&gt;
+  &lt;p&gt;Prochain concert&lt;/p&gt;
+&lt;/section&gt;&lt;/body&gt;&lt;/html&gt;"></iframe></div></div><p><code>h2</code> cible tous les titres de niveau 2 ; <code>section h2</code> cible les titres de niveau 2 situés à l’intérieur d’une section. Les deux sélecteurs ciblent donc le même titre. À origine, importance et couche de cascade identiques, <code>section h2</code> l’emporte car il est plus spécifique : le titre est violet.</p><p>Dans le premier exemple, les sélecteurs <code>section</code> et <code>h2</code> ciblent des éléments différents. Il n’y a pas de conflit de spécificité entre eux.</p></section>
+<p class="tip"><strong>À retenir :</strong> l’héritage transmet certaines valeurs du parent à ses enfants. La spécificité contribue à départager des règles qui ciblent le même élément et la même propriété.</p>
+<section class="notion"><h4>Vérifiez que vous avez compris</h4><ol><li>Si une section a <code>color: red</code>, quelle couleur prend un paragraphe qu’elle contient, sans autre règle de couleur ?</li><li>Si une section a <code>padding: 20px</code>, ses paragraphes ont-ils automatiquement le même padding ?</li><li>Avec <code>h2 { color: blue; }</code> et <code>section h2 { color: orange; }</code>, quelle couleur prend un titre situé dans une section ?</li></ol><details><summary>Afficher les réponses</summary><ol><li>Rouge, par héritage.</li><li>Non, le padding n’est pas hérité.</li><li>Orange, car le deuxième sélecteur est plus spécifique.</li></ol></details></section>
+<p class="resource">Pour approfondir : <a href="https://developer.mozilla.org/fr/docs/Web/CSS/Guides/Cascade/Inheritance">MDN — Héritage</a> ; <a href="https://developer.mozilla.org/fr/docs/Web/CSS/Guides/Cascade/Specificity">MDN — Spécificité</a>.</p></article>
 <article id="flex"><h3>3.3 — Organiser des éléments avec Flexbox</h3><p class="notion-links"><span>Dans cette rubrique :</span> <a href="#flex-valeurs">Valeurs de flex</a></p><pre><code>&lt;div class="liste-playlists"&gt;
   &lt;article class="playlist"&gt;Électro&lt;/article&gt;
   &lt;article class="playlist"&gt;Jazz&lt;/article&gt;
